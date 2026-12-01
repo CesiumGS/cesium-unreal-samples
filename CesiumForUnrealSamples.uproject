@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
-	"Version": 46,
-	"VersionName": "2.31.0",
+	"Version": 47,
+	"VersionName": "2.32.0",
 	"FriendlyName": "Cesium for Unreal Samples",
 	"EngineAssociation": "5.6",
 	"Category": "Geospatial",
